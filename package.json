@@ -1,0 +1,11 @@
+{
+  "name": "internship-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"node backend/server.js\" \"npm start --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
